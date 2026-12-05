@@ -394,6 +394,8 @@ Commercial and Online Services
 
 * `verbit.ai <https://verbit.ai/>`_ - Transcription.
 
+* `Taipe <https://www.taipe.co.il>`_ - Hebrew voice dictation app for Mac and Windows (commercial, with a free plan). Writes into any text field, removes filler words, keeps only the corrected wording, and writes English terms in English inside Hebrew sentences.
+
 * `Text Analytics for health containers <https://learn.microsoft.com/en-us/azure/cognitive-services/language-service/text-analytics-for-health/how-to/use-containers?tabs=language>`_ 
 
 * `Hebrew-Nlp <http://hebrew-nlp.co.il/>`_
